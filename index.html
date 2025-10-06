@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les mots coupés</title>
+    <style>
+        input[type="text"] {
+            width: 20px;
+            height: 20px;
+            font-size: smaller;
+        }
+
+        #btn {
+            width: 150px;
+            height: 40px;
+            border-radius: 5px;
+            border-color: darkgreen;
+            border-width: 4px;
+            background-color: lime;
+            color: white;
+            font-weight: bold;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: large;
+            margin-top: 50px;
+            margin-bottom: 200px;
+
+        }
+
+        .contenu {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .lettres {
+            margin-bottom: 3px;
+
+        }
+
+        .num {
+            margin-left: 4px;
+            font-weight: bold;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 15px;
+        }
+
+        .marge32 {
+            margin-left: 32px;
+        }
+
+        .marge64 {
+            margin-left: 64px;
+        }
+
+        .marge96 {
+            margin-left: 96px;
+        }
+
+        .marge115 {
+            margin-left: 115px;
+        }
+
+        .marge128 {
+            margin-left: 128px;
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(to right, yellow, cyan);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+        }
+
+
+        .gras {
+            font-weight: bold;
+            text-decoration: underline 2px;
+        }
+
+        .parag {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            color: darkred;
+            font-size: large;
+        }
+
+        .titre {
+            text-align: center;
+            font-style: italic;
+            font-size: xx-large;
+            animation: changCoul 10s infinite;
+            transition: color 2s;
+            text-shadow: 2px 2px gray;
+        }
+
+        @keyframes changCoul {
+            0% {
+                color: red;
+
+            }
+
+            33% {
+                color: blue;
+            }
+
+            66% {
+                color: green;
+            }
+
+            100% {
+                color: red;
+            }
+        }
+
+        #num2 {
+            margin-left: 35px;
+            color: brown;
+        }
+
+        #num3 {
+            margin-left: 100px;
+            color: forestgreen;
+        }
+
+        #num7 {
+            margin-left: 68px;
+            color: darkgoldenrod;
+        }
+
+        #a21 {
+            margin-left: 4px;
+        }
+
+        #a310 {
+            margin-left: 37px;
+        }
+
+        #a73 {
+            margin-left: 36px;
+        }
+
+        @media (max-width: 768px) {
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            input[type="text"] {
+                width: 6px;
+                height: 8px;
+                font-size: 8px;
+                font-weight: bold;
+            }
+
+            .contenu {
+                gap: 0px;
+                max-width: 500px;
+            }
+
+            .num {
+                font-size: 10px;
+                margin-left: 0px;
+                margin-right: 2px;
+            }
+
+
+            #num2,
+            #a64,
+            #a65 {
+                margin-left: 18px;
+            }
+
+            #num3 {
+                margin-left: 57px;
+            }
+
+            #num7 {
+                margin-left: 33px;
+            }
+
+            #a21 {
+                margin-left: 0px;
+            }
+
+            #a72,
+            #a71 {
+                margin-left: 34px;
+            }
+
+            #a73 {
+                margin-left: 15px;
+            }
+
+            .marge32,
+            #a310 {
+                margin-left: 18px
+            }
+
+            .marge96 {
+                margin-left: 55px;
+            }
+
+            .marge64 {
+                margin-left: 36px;
+            }
+
+            .marge128 {
+                margin-left: 72px;
+            }
+        }
+
+        input {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="titre">
+        <h1>Les mots coupés !</h1>
+    </div>
+    <div class="contenu">
+
+        <div class="lettres">
+            <div class="marge115">
+                <span class="num" id="num3">(3)</span>
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a31" class="marge96">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a32" class="marge96">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a33" class="marge96">
+
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a34" class="marge96">
+                <span class="num" style=" color: red;">(4)</span>
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a35" class="marge96">
+                <input maxlength=1 type="text" id="a41">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a36" class="marge96">
+                <input maxlength=1 type="text" id="a42">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a37" class="marge96">
+                <input maxlength=1 type="text" id="a43">
+
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a38" class="marge96">
+                <input maxlength=1 type="text" id="a44">
+                <span class="num" style=" color: deeppink;">(5)</span>
+                <span class="num" id="num7">(7)</span>
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a39" class="marge96">
+                <input maxlength=1 type="text" id="a45">
+                <input maxlength=1 type="text" id="a51">
+                <input maxlength=1 type="text" id="a71" class="marge64">
+                <span class="num" style="color: blue;">(8)</span>
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <span class="num" id="num2">(2)</span>
+                <input maxlength=1 type="text" id="a310">
+                <input maxlength=1 type="text" id="a46">
+                <input maxlength=1 type="text" id="a52">
+                <input maxlength=1 type="text" id="a72" class="marge64">
+                <input maxlength=1 type="text" id="a81">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <span class="num" style="color: cornflowerblue;">(1)</span>
+                <input maxlength=1 type="text" id="a21">
+                <input maxlength=1 type="text" id="a311" class="marge32">
+                <input maxlength=1 type="text" id="a47">
+                <input maxlength=1 type="text" id="a53">
+                <span class="num" style="color: lightslategray;">(6)</span>
+                <input maxlength=1 type="text" id="a73">
+                <input maxlength=1 type="text" id="a82">
+            </div>
+        </div>
+        <div class="lettres">
+            <label for=""
+                style="color: darkmagenta; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 15.8px; ">Clé
+                D'incription :</label>
+            <input maxlength=1 type="text" id="a11">
+            <input maxlength=1 type="text" id="a22">
+            <input maxlength=1 type="text" id="L" value="l" readonly>
+            <input maxlength=1 type="text" id="a312">
+            <input maxlength=1 type="text" id="a48">
+            <input maxlength=1 type="text" id="a54">
+            <input maxlength=1 type="text" id="a61">
+            <input maxlength=1 type="text" id="A" value="a" readonly>
+            <input maxlength=1 type="text" id="a74">
+            <input maxlength=1 type="text" id="a83">
+            <input maxlength=1 type="text" id="2" value="2" readonly>
+            <input maxlength=1 type="text" id="B" value="B" readonly>
+            <input maxlength=1 type="text" id="I" value="I" readonly>
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a12">
+                <input maxlength=1 type="text" id="a23">
+                <input maxlength=1 type="text" id="a313" class="marge32">
+                <input maxlength=1 type="text" id="a49">
+                <input maxlength=1 type="text" id="a55">
+                <input maxlength=1 type="text" id="a62">
+                <input maxlength=1 type="text" id="a75" class="marge32">
+                <input maxlength=1 type="text" id="a84">
+            </div>
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a13">
+                <input maxlength=1 type="text" id="a24">
+                <input maxlength=1 type="text" id="a410" class="marge64">
+                <input maxlength=1 type="text" id="a56">
+                <input maxlength=1 type="text" id="a63">
+                <input maxlength=1 type="text" id="a76" class="marge32">
+                <input maxlength=1 type="text" id="a85">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a14">
+                <input maxlength=1 type="text" id="a25">
+                <input maxlength=1 type="text" id="a411" class="marge64">
+                <input maxlength=1 type="text" id="a64" class="marge32">
+                <input maxlength=1 type="text" id="a77" class="marge32">
+                <input maxlength=1 type="text" id="a86">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a15">
+                <input maxlength=1 type="text" id="a26">
+                <input maxlength=1 type="text" id="a412" class="marge64">
+                <input maxlength=1 type="text" id="a65" class="marge32">
+                <input maxlength=1 type="text" id="a87" class="marge64">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a16">
+                <input maxlength=1 type="text" id="a27">
+                <input maxlength=1 type="text" id="a66" class="marge128">
+            </div class="marge115*">
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a17">
+            </div>
+
+        </div>
+        <div class="lettres">
+            <div class="marge115">
+                <input maxlength=1 type="text" id="a18">
+            </div>
+
+        </div>
+
+    </div>
+    </div>
+    <div style="width: 50%;">
+        <p class="parag">
+            (1): Une conception d’orienté objet qui dit que une classe peut <span class="gras">hériter</span> les
+            caractéristiques d’une autre
+            classe.
+        </p>
+        <p class="parag">
+            (2): Est une fonction définie à l’intérieur d’une classe <span class="gras">(ex : demarrer( ) , arreter( ),
+                accelerer( ).)</span>
+        </p>
+        <p class="parag">
+            (3): <span class="gras">Approche</span> traditionnelle basée sur les procédures et les fonctions.
+        </p>
+        <p class="parag">
+            (4): Le logiciel est formé d'une collection <span class="gras">d'objets</span> indépendants qui manipulent à
+            la fois une structure de
+            données et un comportement.
+        </p>
+        <p class="parag">
+            (5): <span class="gras">Un prototype de modèle</span>Un prototype de modèle prévu pour l'objet.
+        </p>
+        <p class="parag">
+            (6): Est <span class="gras">une représentation</span> simplifiée de la réalité , qui abstrait les éléments
+            essentiels pour décrire un
+            système.
+        </p>
+        <p class="parag">
+            (7): Un modèle de software ( logiciel ) caractérisé par la façon <span class="gras">itérative</span> des
+            tâches.
+        </p>
+        <p class="parag">
+            (8): Dites aussi comme un synonyme de <span class="gras">«objets»</span>.
+        </p>
+    </div>
+    <div style="width: 200px;">
+        <input maxlength=1 type="button" value="Valider" id="btn" onclick="return verif()">
+    </div>
+    <script>
+
+        let words = ["heritage", "methode", "fonctionnelle", "orienteobjet", "classe", "modele", "spirale", "entites"];
+
+        function verif() {
+            let verifier = true;
+            let motsInvalides = [];
+
+            for (let i = 0; i < words.length; i++) {
+                if (verifword(i) === false) {
+                    verifier = false;
+                    motsInvalides.push(i + 1);
+                }
+            }
+
+            if (verifier) {
+                document.getElementById("a11").value = "H"
+                document.getElementById("a54").value = "S"
+                alert("✅ Bien joué ! Vous avez trouvé votre code d'inscription HelloSmart2BI !");
+
+            } else {
+                alert("❌ Les mots numéro " + motsInvalides.join(", ") + " ne sont pas valides !");
+            }
+        }
+
+        function verifword(wordId) {
+            let id = wordId + 1;
+            let ch = words[wordId];
+            let verifier = true;
+
+            for (let i = 0; i < ch.length; i++) {
+                let pointer = "a" + id.toString() + (i + 1).toString();
+                let valuetocompare = document.getElementById(pointer).value;
+
+                if (valuetocompare != ch[i]) {
+                    verifier = false;
+                    if (valuetocompare != "") {
+                        document.getElementById(pointer).style.color = "red";
+                    }
+                } else {
+                    document.getElementById(pointer).style.color = "green";
+                }
+            }
+
+            return verifier;
+        }
+
+
+    </script>
+
+</body>
+
+</html>
